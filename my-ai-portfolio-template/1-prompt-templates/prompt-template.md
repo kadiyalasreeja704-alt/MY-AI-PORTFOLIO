@@ -4,7 +4,7 @@
 
 ## Weak prompt (before)
 ```
-EXPILAN THE MACHINE LEARNING
+Machine learning lets computers spot patterns in data and make predictions without hard-coded rules. Algorithms train on examples—using labeled data (supervised), unlabeled data (unsupervised), or trial-and-error rewards (reinforcement)—to build models that improve over time. You see it in recommendations, fraud alerts, medical scans, and voice assistants. Good data matters, because biased or messy inputs lead to flawed decisions.
 ```
 
 ## Improved prompt (after)
