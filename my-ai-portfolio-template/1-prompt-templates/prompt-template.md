@@ -4,29 +4,29 @@
 
 ## Weak prompt (before)
 ```
-paste the original prompt here
+EXPILAN THE MACHINE LEARNING
 ```
 
 ## Improved prompt (after)
 ```
-ROLE:
-TASK:
-CONTEXT:
-INSTRUCTIONS / CONSTRAINTS:
-FORMAT / AUDIENCE / TONE:
+ROLE: ACTS AS TEACHER
+TASK: DEFINATION OF MACHINE LEARNING
+CONTEXT: IN POINTS SO STUDENTS CAN UNDERSTAND
+INSTRUCTIONS / CONSTRAINTS: STEP BY STEP
+FORMAT / AUDIENCE / TONE: CASUAL
 ```
 
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before |  |  |  |  |
-| ChatGPT | after |  |  |  |  |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| ChatGPT | before |4  |3  | 3 |4  |
+| ChatGPT | after | 5 | 4 |5  | 5 |
+| Gemini | before |4  |2  |2  | 3 |
+| Gemini | after |  5| 4 | 4 |  5|
+| Claude | before |3  |  2| 3 |2  |
+| Claude | after |5  |  5| 5 |5  |
+| Copilot | before | 3 |  4|2  | 2 |
+| Copilot | after | 5 |4  | 4 |  5|
 
 ## Failure observed
 
